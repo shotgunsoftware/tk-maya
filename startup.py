@@ -135,7 +135,7 @@ class MayaLauncher(SoftwareLauncher):
                 "Preparing Maya Launch via Toolkit Classic methodology ..."
             )
             required_env["SGTK_ENGINE"] = self.engine_name
-            required_env["SGTK_CONTEXT"] = sgtk.context.serialize(self.context)
+            required_env["SGTK_CONTEXT"] = self.context.serialize(use_json=True)
 
         if file_to_open:
             # Add the file name to open to the launch environment
